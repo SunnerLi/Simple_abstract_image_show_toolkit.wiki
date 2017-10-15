@@ -24,3 +24,7 @@ Second, you should load your tensor and use the `work` function:
 
 >> work([images,], scale=2)              # Show the image with shrink 2 times
 ```
+
+Data
+---
+This toolkit use [Ear-Pen](https://github.com/SunnerLi/Ear-Pen) data repository as example. You should refer the introduction of that repo to see how to deal with the tensor first.    
