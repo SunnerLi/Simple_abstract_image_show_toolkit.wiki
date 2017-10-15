@@ -31,4 +31,4 @@ Opencv
 
 Data
 ---
-This toolkit use [Ear-Pen](https://github.com/SunnerLi/Ear-Pen) data repository as example. You should refer the introduction of that repo to see [how to deal with](https://github.com/SunnerLi/Ear-Pen/tree/master/generate) the tensor first.    
+This toolkit use [Ear-Pen](https://github.com/SunnerLi/Ear-Pen) data repository as example. You should refer the introduction of that repo to see how to deal with the tensor first ([generate the data](https://github.com/SunnerLi/Ear-Pen/tree/master/generate) and [put the essential code and file into current folder](https://github.com/SunnerLi/Ear-Pen/tree/master/load)).    
